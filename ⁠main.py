@@ -1,4 +1,4 @@
-import cadquery as cq
+import  cadquery as cq
 
 # 1. สร้างฐาน 100 x 100 x 3 mm
 base = cq.Workplane("XY").box(100, 100, 3)
